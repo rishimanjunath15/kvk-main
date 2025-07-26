@@ -224,7 +224,7 @@ export default function AboutPage() {
       {/* Milestones */}
       <section>
         <FadeUpSection>
-          <h2 className="mb-8 text-center text-2xl font-bold">Our Journey & Achievements</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold">Our Certificates & Achievements</h2>
         </FadeUpSection>
 
         <div className="relative mx-auto max-w-4xl">
@@ -234,65 +234,42 @@ export default function AboutPage() {
           <div className="space-y-12">
             {[
               {
-                year: "2010",
-                title: "Foundation",
+                year: "2019",
+                title: "Lions Blood Bank",
                 description: "KVK was established by a group of friends from multiple disciplines across the country to contribute towards a cognitive society.",
-              },
-              {
-                year: "2011",
-                title: "Blood Link Launch",
-                description: "KVK Blood Link initiative was launched to support emergency blood needs.",
+             certificate:"lions blood bank.pdf"
               },
               {
                 year: "2012",
-                title: "AIDS Awareness",
-                description: "Red Ribbon Express & Bike Rally conducted to spread AIDS awareness.",
-              },
-              {
-                year: "2013",
-                title: "Math Workshop",
-                description: "Modules introduced to Government School students as part of a mathematics workshop.",
-              },
-              {
-                year: "2014",
-                title: "Blood Group Awareness",
-                description: "Blood group testing and awareness for students from underprivileged backgrounds.",
-              },
-              {
-                year: "2015",
-                title: "Donor Recognition",
-                description: "Blood Donors Flag released to honor consistent contributors.",
-              },
-              {
-                year: "2016",
-                title: "Technical Talk",
-                description: "Talk by Dr. Sunil Chitrashekariah, Principal Modelling Engineer at Dialog Semiconductors.",
-              },
-              {
-                year: "2017",
-                title: "Global Recognition",
-                description: "Delegates from the United Kingdom visited our NGO for collaboration and recognition.",
-              },
-              {
-                year: "2018",
-                title: "Growth & Innovation",
-                description: "Introduced LEGO Robotics Workshop for students and inaugurated the 2nd KVK office at Hulimavu.",
-              },
-              {
-                year: "2019",
-                title: "Disaster Management",
-                description: "Conducted relief and training programs for natural disasters in Kodagu & Chikkamagaluru.",
+                title: "Rastrothaana Rakthanidhi",
+                description: "KVK Blood Link initiative was launched to support emergency blood needs.",
+                 certificate:"Rastrothaana Rakthanidhi.pdf"
               },
               {
                 year: "2020",
-                title: "COVID Response",
-                description: "Felicitation for COVID warriors and inauguration of an indoor sports facility.",
+                title: "Sanjay Gandhi",
+                description: "Red Ribbon Express & Bike Rally conducted to spread AIDS awareness.",
+              certificate:"Sanjay Gandhi.pdf"
+             
               },
               {
-                year: "2023",
-                title: "Digital Transformation",
-                description: "Launched a comprehensive digital platform to reach a wider audience.",
+                year: "2020",
+                title: "Department of Transfusion",
+                description: "Modules introduced to Government School students as part of a mathematics workshop.",
+            certificate:"Department of Transfusion.pdf"
               },
+              {
+                year: "2016",
+                title: "Department of Bood bank",
+                description: "Blood group testing and awareness for students from underprivileged backgrounds.",
+              certificate:"Department of Bood bank.pdf"
+              },
+              {
+                year: "2021",
+                title: "Indian Red Cross Society",
+                description: "Blood group testing and awareness for students from underprivileged backgrounds.",
+              certificate:"Indian Red Cross Society.pdf"
+              }
             ].map((milestone, index) => (
               <TimelineItem key={index} index={index}>
                 <div className="relative">
@@ -315,6 +292,16 @@ export default function AboutPage() {
                       <div className="mb-2 inline-block rounded bg-orange-100 px-2 py-1 text-sm font-semibold text-orange-800">
                         {milestone.year}
                       </div>
+                       <a
+                    href={`/certificates/${milestone.certificate}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs text-orange-600 hover:text-orange-800 hover:underline transition-colors"
+                    title="View Certificate"
+                  >
+                    <Award className="h-3 w-3" />
+                    Certificate
+                  </a>
                       <h3 className="mb-2 text-lg font-bold">{milestone.title}</h3>
                       <p className="text-sm text-gray-600">{milestone.description}</p>
                     </div>
