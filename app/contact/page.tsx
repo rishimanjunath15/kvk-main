@@ -56,7 +56,7 @@ export default function ContactPage() {
 
     try {
       setIsSubmitting(true)
-      const response = await axios.post(`${process.env.NEXT_PUBLIC_API_URL}/api/contact`, formData)
+      const response = await axios.post(`/api/contact`, formData)
 
       setIsSubmitted(true)
       setFormData({
@@ -103,9 +103,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-medium">Address</h3>
                   <address className="not-italic text-sm text-gray-600">
-                    123 Cultural Street
-                    <br />
-                    Bengaluru, Karnataka 560001
+                    #646 18th main padmanabhanagara, Bengaluru, Karnataka 560045
                     <br />
                     India
                   </address>
@@ -116,8 +114,7 @@ export default function ContactPage() {
                 <Phone className="mr-3 h-5 w-5 text-orange-600" />
                 <div>
                   <h3 className="font-medium">Phone</h3>
-                  <p className="text-sm text-gray-600">+91 9876543210</p>
-                  <p className="text-sm text-gray-600">+91 9876543211</p>
+                  <p className="text-sm text-gray-600">+91 9980004444</p>
                 </div>
               </div>
 
@@ -126,7 +123,6 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-medium">Email</h3>
                   <p className="text-sm text-gray-600">kvkocean@gmail.com</p>
-                  <p className="text-sm text-gray-600">support@kvk.org</p>
                 </div>
               </div>
 

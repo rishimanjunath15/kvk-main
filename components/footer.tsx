@@ -58,7 +58,7 @@ export default function Footer() {
                 <p>#646 18th main padmanabhanagara, Bengaluru, Karnataka 560045</p>
                 <p>India</p>
                 <p>Phone: +91 9980004444</p>
-                <p>Email: info@kvk.org</p>
+                <p>kvkocean@gmail.com</p>
               </address>
             </div>
 

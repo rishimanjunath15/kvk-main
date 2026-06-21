@@ -11,7 +11,23 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata = {
   title: "Karnataka Vidyarthi Koota (KVK)",
   description: "A social service and cultural organization",
-  generator: 'v0.dev'
+  generator: 'v0.dev',
+  icons: {
+    icon: "/kvk-logo.png",
+    shortcut: "/kvk-logo.png",
+    apple: "/kvk-logo.png",
+  },
+  openGraph: {
+    title: "Karnataka Vidyarthi Koota (KVK)",
+    description: "A social service and cultural organization",
+    images: [
+      {
+        url: "/kvk-logo.png",
+        width: 800,
+        height: 600,
+      },
+    ],
+  },
 }
 
 export default function RootLayout({
@@ -20,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
         <AuthProvider>
           <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>

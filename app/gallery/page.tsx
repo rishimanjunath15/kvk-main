@@ -1,3 +1,6 @@
+"use client"
+
+import { useMemo, useState } from "react"
 import { Card, CardContent } from "@/components/ui/card"
 import ImageWithFallback from "@/components/image-with-fallback"
 import { FadeUpSection, StaggerContainer, StaggerItem, AnimatedCard } from "@/components/animations"
@@ -117,7 +120,16 @@ const galleryItems = [
 ]
 
 
+const categories = ["All", "Cultural", "Social Service", "Educational", "Environmental", "Socail Service"]
+
 export default function GalleryPage() {
+  const [activeCategory, setActiveCategory] = useState("All")
+
+  const filteredItems = useMemo(() => {
+    if (activeCategory === "All") return galleryItems
+    return galleryItems.filter((item) => item.category === activeCategory)
+  }, [activeCategory])
+
   return (
     <div className="container py-12 md:py-16">
       <FadeUpSection>
@@ -130,10 +142,25 @@ export default function GalleryPage() {
         </div>
       </FadeUpSection>
 
-      {/* Gallery Grid */}
+      <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
+        {categories.map((category) => (
+          <button
+            key={category}
+            onClick={() => setActiveCategory(category)}
+            className={`rounded-full border px-4 py-2 text-sm transition ${
+              activeCategory === category
+                ? "border-orange-600 bg-orange-600 text-white"
+                : "border-gray-300 bg-white text-gray-700 hover:border-orange-600 hover:text-orange-600"
+            }`}
+          >
+            {category}
+          </button>
+        ))}
+      </div>
+
       <StaggerContainer>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          {galleryItems.map((item) => (
+          {filteredItems.map((item) => (
             <StaggerItem key={item.id}>
               <AnimatedCard>
                 <Link href={`/gallery/${item.slug}`}>

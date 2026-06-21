@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
+import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Menu, X, LogIn, LogOut, User } from "lucide-react"
@@ -54,17 +55,23 @@ export default function Navbar() {
       )}
     >
       <div className="container flex h-16 items-center justify-between">
-        <Link href="/" className="flex items-center space-x-2">
-          <motion.span
-            className="text-xl font-bold text-orange-600"
+        <Link href="/" className="flex items-center space-x-3">
+          <motion.div
+            className="relative h-14 w-14 md:h-16 md:w-16"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            KVK
-          </motion.span>
+            <Image
+              src="/kvk-logo.png"
+              alt="KVK Logo"
+              fill
+              className="object-contain"
+              sizes="(max-width: 768px) 56px, 64px"
+            />
+          </motion.div>
           <motion.span
-            className="hidden md:inline-block font-semibold"
+            className="hidden md:inline-block text-base font-semibold leading-tight tracking-wide"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.2 }}

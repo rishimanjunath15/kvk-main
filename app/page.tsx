@@ -24,7 +24,7 @@ export default function Home() {
           </TextReveal>
           <TextReveal delay={0.2}>
             <p className="mx-auto mb-8 max-w-2xl text-lg text-gray-600 md:text-xl">
-              Preserving our cultural heritage and serving the community through social initiatives
+              empowering youth and communities through voluntary blood donation, education support, and cultural preservation since 2010.
             </p>
           </TextReveal>
           <div className="flex flex-col space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0 justify-center">
