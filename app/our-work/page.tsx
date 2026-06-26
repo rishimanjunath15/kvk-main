@@ -1,10 +1,16 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+<<<<<<< HEAD
 import { ChevronRight, Heart } from "lucide-react"
 import ImageWithFallback from "@/components/image-with-fallback"
 import { FadeUpSection, SlideIn, ScrollProgress, AnimatedButton ,TimelineItem} from "@/components/animations"
 import VolunteerDialog from "@/components/volunteer-dialog"
+=======
+import { ChevronRight } from "lucide-react"
+import ImageWithFallback from "@/components/image-with-fallback"
+import { FadeUpSection, SlideIn, ScrollProgress, AnimatedButton ,TimelineItem} from "@/components/animations"
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 
 
 // Work Categories
@@ -133,7 +139,11 @@ export default function OurWorkPage() {
                         ))}
                       </ul>
                     </div>
+<<<<<<< HEAD
                     <div className="flex flex-wrap gap-3 pt-4">
+=======
+                    <div className="pt-4">
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                       <AnimatedButton>
                         <Link href={`/our-work/${category.id}`}>
                           <Button variant="outline" className="gap-2">
@@ -142,9 +152,12 @@ export default function OurWorkPage() {
                           </Button>
                         </Link>
                       </AnimatedButton>
+<<<<<<< HEAD
                       <AnimatedButton>
                         <VolunteerDialog section={category.title} />
                       </AnimatedButton>
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                     </div>
                   </div>
                 </SlideIn>
@@ -291,12 +304,18 @@ export default function OurWorkPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <AnimatedButton>
+<<<<<<< HEAD
               <VolunteerDialog>
                 <Button className="bg-orange-600 hover:bg-orange-700">
                   <Heart className="mr-2 h-4 w-4" />
                   Volunteer With Us
                 </Button>
               </VolunteerDialog>
+=======
+              <Link href="/contact">
+                <Button className="bg-orange-600 hover:bg-orange-700">Volunteer With Us</Button>
+              </Link>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
             </AnimatedButton>
             <AnimatedButton>
               <Link href="/contact">

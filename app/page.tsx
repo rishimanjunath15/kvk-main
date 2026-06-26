@@ -3,7 +3,10 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { ChevronRight, Award, Users, Heart, Calendar } from "lucide-react"
 import ImageWithFallback from "@/components/image-with-fallback"
+<<<<<<< HEAD
 import VolunteerDialog from "@/components/volunteer-dialog"
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 import {
   FadeUpSection,
   StaggerContainer,
@@ -38,7 +41,10 @@ export default function Home() {
                   Learn More <ChevronRight className="ml-2 h-4 w-4" />
                 </Button></Link>
             </AnimatedButton>
+<<<<<<< HEAD
             <VolunteerDialog />
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
           </div>
         </div>
         <div className="absolute inset-0 z-0 bg-[url('https://indiachalk.com/wp-content/uploads/2021/09/00.-blog-feature-image-india-chalk-scaled.jpg')]  bg-cover bg-no-repeat opacity-35"></div>

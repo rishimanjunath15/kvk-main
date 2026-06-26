@@ -141,6 +141,7 @@ export default function ContactPage() {
           <div className="mt-6">
             <h3 className="mb-3 text-lg font-semibold">Find Us On Map</h3>
             <div className="aspect-video overflow-hidden rounded-lg border bg-gray-100">
+<<<<<<< HEAD
               <iframe
                 src="https://www.google.com/maps?q=646+18th+main+padmanabhanagara+Bengaluru+Karnataka+560045&output=embed"
                 width="100%"
@@ -152,6 +153,16 @@ export default function ContactPage() {
                 title="KVK Location"
                 className="h-full w-full"
               />
+=======
+              {/* This would be a Google Maps iframe in a real implementation */}
+              <div className="flex h-full items-center justify-center bg-gray-200 p-4 text-center text-gray-500">
+                <p>
+                  Google Maps Embed
+                  <br />
+                  <span className="text-sm">(Map showing KVK location in Bengaluru)</span>
+                </p>
+              </div>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
             </div>
           </div>
         </div>

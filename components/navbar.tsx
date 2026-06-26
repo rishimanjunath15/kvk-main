@@ -110,9 +110,13 @@ export default function Navbar() {
           </nav>
           <div className="items-center space-x-4 md:flex hidden">
             <AnimatedButton>
+<<<<<<< HEAD
               <Link href="/blood-donation">
                 <Button className="bg-orange-600 hover:bg-orange-700">Donate Now</Button>
               </Link>
+=======
+              <Button className="bg-orange-600 hover:bg-orange-700">Donate Now</Button>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
             </AnimatedButton>
             {session ? (
               <DropdownMenu>
@@ -207,9 +211,13 @@ export default function Navbar() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.3, delay: navItems.length * 0.05 }}
                 >
+<<<<<<< HEAD
                   <Link href="/blood-donation">
                     <Button className="bg-orange-600 hover:bg-orange-700 w-full">Donate Now</Button>
                   </Link>
+=======
+                  <Button className="bg-orange-600 hover:bg-orange-700 w-full">Donate Now</Button>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                 </motion.div>
                 {session ? (
                   <>

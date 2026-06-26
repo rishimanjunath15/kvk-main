@@ -1,12 +1,18 @@
 import type { Metadata } from "next"
 import { Card, CardContent } from "@/components/ui/card"
+<<<<<<< HEAD
 import { Button } from "@/components/ui/button"
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 import Link from "next/link"
 import { ChevronRight } from "lucide-react"
 import ImageWithFallback from "@/components/image-with-fallback"
 import { FadeUpSection, SlideIn, ScrollProgress, AnimatedButton } from "@/components/animations"
 import Image from "next/image"
+<<<<<<< HEAD
 import VolunteerDialog from "@/components/volunteer-dialog"
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 
 export const metadata: Metadata = {
     title: "Environmental Initiatives | Lions Club Bangalore",
@@ -111,10 +117,20 @@ export default function EnvironmentPage() {
                                         Donate Now
                                     </Link>
                                 </AnimatedButton>
+<<<<<<< HEAD
                                 <AnimatedButton>
                                     <VolunteerDialog section="Environment">
                                         <Button className="bg-green-600 hover:bg-green-700">Volunteer</Button>
                                     </VolunteerDialog>
+=======
+                                <AnimatedButton  >
+                                    <Link
+                                        href="/volunteer"
+                                        className="inline-flex h-10 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                                    >
+                                        Volunteer
+                                    </Link>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                                 </AnimatedButton>
                             </div>
                         </CardContent>

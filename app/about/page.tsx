@@ -36,6 +36,7 @@ export default function AboutPage() {
               Karnataka Vidyarthi Koota, one of the biggest NGOs in India,
               works towards creating awareness for the cause of Voluntary
               Blood Donation and its importance by motivating young blood
+<<<<<<< HEAD
               donors and the public to donate blood voluntarily after
               reaching the age of 18, contributing to life-saving moments
               and helping eradicate blood shortages when they are most
@@ -45,6 +46,17 @@ export default function AboutPage() {
               provides a platform for talented students to showcase their
               abilities, and supports people willing to pursue their career
               in the field of art and culture.
+=======
+              donors and public with good health to self-drive themselves for
+              donating blood voluntarily after attaining age of 18 years and
+              thereby contribute in life saving moments and thereby eradicate
+              the shortage of blood at times mostly needed, providing
+              education aids and grants to deserving students who have
+              been deprived with opportunities to aim for higher education
+              due to poor financial background, provide platform for talented
+              students to showcase their talent and thereby support people
+              willing to purse their carrier in the field of art and culture.
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 
             </p>
             {/* <p className="text-gray-600">
@@ -171,6 +183,7 @@ export default function AboutPage() {
                 topic: "finance,admin,woman",
               },
               {
+<<<<<<< HEAD
                 name: "Rishi Manjunath",
                 role: "Tech Lead",
                 bio: "An aspiring web developer, Rishi blends creativity with technical precision to deliver scalable and innovative digital solutions.",
@@ -184,10 +197,32 @@ export default function AboutPage() {
                 name: "Druva Suresh",
                 role: "Tech Lead",
                 bio: "Tech-savvy and driven, Druva crafts intuitive and robust web experiences. His passion for coding is matched only by his commitment to social good.",
+=======
+                name: "Shri. Rishi Manjunath",
+                role: "Junior Tech Lead",
+                bio: "Aspiring web developer and an entrepreneur, Rishi blends creativity with technical precision to deliver scalable and innovative digital solutions.",
+                image: "https://res.cloudinary.com/dl4kyk1ff/image/upload/v1744379909/WhatsApp_Image_2025-04-11_at_19.26.23_63a4b125_xfyptr.jpg",
+                topic: "man,musician,indian",
+              },
+              {
+                name: "Shri. Uttam Seervi",
+                role: "Tech Lead",
+                bio: "A passionate web developer, Uttam leads with a vision for inclusive technology, mentoring teams and pushing boundaries of what’s possible on the web.",
+                image: "https://res.cloudinary.com/dl4kyk1ff/image/upload/v1744380057/WhatsApp_Image_2025-04-11_at_19.30.08_448cda1d_e6gvpv.jpg",
+                topic: "Student, Developer",
+              },
+              {
+                name: "Shri. Druva Suresh",
+                role: "Tech Lead",
+                bio: "Tech-savvy and driven, Druva crafts intuitive and robust web experiences. His passion for coding is matched only by his commitment to social good.",
+                image: "https://res.cloudinary.com/dl4kyk1ff/image/upload/v1744380462/WhatsApp_Image_2025-04-11_at_19.34.04_9f275eea_ot89kg.jpg",
+                topic: "man,tech,indian",
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
               },
             ].map((member, index) => (
               <StaggerItem key={index}>
                 <AnimatedCard>
+<<<<<<< HEAD
                   <Card className={member.image ? "overflow-hidden" : "text-center"}>
                     {member.image && (
                       <div className="aspect-square overflow-hidden">
@@ -206,6 +241,24 @@ export default function AboutPage() {
                       <p className="text-sm font-medium text-orange-600">{member.role}</p>
                     </CardHeader>
                     <CardContent className={member.image ? "p-4 pt-0" : ""}>
+=======
+                  <Card className="overflow-hidden">
+                    <div className="aspect-square overflow-hidden">
+                      <ImageWithFallback
+                        src={member.image || "/placeholder.svg"}
+                        alt={member.name}
+                        width={300}
+                        height={300}
+                        unsplashTopic={member.topic}
+                        className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
+                      />
+                    </div>
+                    <CardHeader className="p-4 pb-2">
+                      <CardTitle className="text-lg">{member.name}</CardTitle>
+                      <p className="text-sm font-medium text-orange-600">{member.role}</p>
+                    </CardHeader>
+                    <CardContent className="p-4 pt-0">
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                       <p className="text-sm text-gray-600">{member.bio}</p>
                     </CardContent>
                   </Card>

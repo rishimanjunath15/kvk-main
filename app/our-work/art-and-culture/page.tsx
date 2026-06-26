@@ -2,11 +2,18 @@ import { Metadata } from "next"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+<<<<<<< HEAD
 import { ChevronRight } from "lucide-react"
 import ImageWithFallback from "@/components/image-with-fallback"
 import { FadeUpSection, SlideIn, ScrollProgress, AnimatedButton } from "@/components/animations"
 import Image from "next/image"
 import VolunteerDialog from "@/components/volunteer-dialog"
+=======
+import { ChevronRight } from 'lucide-react'
+import ImageWithFallback from "@/components/image-with-fallback"
+import { FadeUpSection, SlideIn, ScrollProgress, AnimatedButton } from "@/components/animations"
+import Image from "next/image"
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 
 export const metadata: Metadata = {
     title: "Art and Culture Initiatives | Lions Club Bangalore",
@@ -100,9 +107,15 @@ export default function ArtAndCulturePage() {
                                     </Link>
                                 </AnimatedButton>
                                 <AnimatedButton>
+<<<<<<< HEAD
                                     <VolunteerDialog section="Art and Culture">
                                         <Button className="bg-green-600 hover:bg-green-700">Volunteer</Button>
                                     </VolunteerDialog>
+=======
+                                    <Link href="/volunteer" className="inline-flex h-10 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">
+                                        Volunteer
+                                    </Link>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                                 </AnimatedButton>
                             </div>
                         </CardContent>

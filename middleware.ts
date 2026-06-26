@@ -14,6 +14,10 @@ export default withAuth(
 
 export const config = {
     matcher: [
+<<<<<<< HEAD
+=======
+        "/blood-donation/:path*",
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
         "/dashboard/:path*"
     ]
 }; 

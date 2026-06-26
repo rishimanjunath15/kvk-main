@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { NextAuthOptions } from 'next-auth';
 import GoogleProvider from 'next-auth/providers/google';
 import axios from 'axios';
@@ -57,6 +58,29 @@ async function sendNewUserEmail(user: { name?: string | null; email?: string | n
     }
 }
 
+=======
+import { NextAuthOptions, Session, User } from 'next-auth';
+import GoogleProvider from 'next-auth/providers/google';
+import { randomBytes } from 'crypto';
+import axios from 'axios';
+
+// Validate API URL
+const DASHBOARD_API_URL = process.env.NEXT_PUBLIC_API_URL;
+if (!DASHBOARD_API_URL) {
+    throw new Error('DASHBOARD_API_URL environment variable is not set');
+}
+
+// Create axios instance with default config
+const api = axios.create({
+    timeout: 5000, // Reduced timeout to 5 seconds
+    headers: {
+        'Content-Type': 'application/json',
+    },
+    baseURL: DASHBOARD_API_URL
+});
+
+// Extend the Session and User types
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 declare module 'next-auth' {
     interface Session {
         user: {
@@ -96,13 +120,18 @@ export const authOptions: NextAuthOptions = {
     },
     session: {
         strategy: 'jwt',
+<<<<<<< HEAD
         maxAge: 30 * 24 * 60 * 60,
+=======
+        maxAge: 30 * 24 * 60 * 60, // 30 days
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
     },
     callbacks: {
         async signIn({ user, account }) {
             if (!user.email) return false;
 
             if (account?.provider === 'google') {
+<<<<<<< HEAD
                 if (DASHBOARD_API_URL) {
                     try {
                         const response = await api.get('/api/users', {
@@ -133,6 +162,38 @@ export const authOptions: NextAuthOptions = {
                             console.error('Error during sign in:', error);
                         }
                     }
+=======
+                try {
+                    // First try to get the user
+                    const response = await api.get('/api/users', {
+                        params: { email: user.email },
+                        timeout: 3000 // 3 second timeout for this specific request
+                    });
+                    return true;
+                } catch (error: any) {
+                    // If user doesn't exist (404), create them
+                    if (error.response?.status === 404) {
+                        try {
+                            const randomPassword = randomBytes(32).toString('hex');
+                            await api.post('/api/users', {
+                                email: user.email,
+                                name: user.name,
+                                image: user.image,
+                                password: randomPassword,
+                                role: 'MODERATOR'
+                            }, {
+                                timeout: 3000 // 3 second timeout for this specific request
+                            });
+                            return true;
+                        } catch (createError) {
+                            console.error('Error creating user:', createError);
+                            return false;
+                        }
+                    }
+                    // For other errors, log them but allow sign in
+                    console.error('Error during sign in:', error);
+                    return true; // Changed to true to allow sign in even if API fails
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                 }
             }
             return true;

@@ -19,7 +19,10 @@ import {
   SlideIn,
 } from "@/components/animations"
 import Link from "next/link"
+<<<<<<< HEAD
 import VolunteerDialog from "@/components/volunteer-dialog"
+=======
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
 
 // Health data object
 const healthData = {
@@ -173,9 +176,13 @@ export function HealthInitiativeDetails({ onClose }: HealthInitiativeDetailsProp
                   <h3 className="text-xl font-semibold mb-4">Get Involved</h3>
                   <div className="space-y-4">
                     <AnimatedButton>
+<<<<<<< HEAD
                       <VolunteerDialog section="Health">
                         <Button className="w-full bg-emerald-600 hover:bg-emerald-700">Volunteer Now</Button>
                       </VolunteerDialog>
+=======
+                      <Button className="w-full bg-emerald-600 hover:bg-emerald-700">Volunteer Now</Button>
+>>>>>>> ced6f3930651920b42cae4555679eaf09702b52a
                     </AnimatedButton>
                     <AnimatedButton>
                       <Button variant="outline" className="w-full">
